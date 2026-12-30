@@ -1,0 +1,6 @@
+{
+  "name": "先别剪！ Don't Snip Yet!",
+  "description": "一款紧张又搞笑的3D竖屏剪引线反应小游戏。盯紧打火机的假动作，等引线真正点燃的那一瞬间松手剪断！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
